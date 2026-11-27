@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Jay Hulom — website designer and front-end developer" />
+    <meta name="description" content="Jay Hulom is a Cebu-based website designer and front-end developer creating responsive websites, e-commerce experiences, CRM workflows, and email designs." />
+    <meta name="theme-color" content="#f4f2eb" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jay Hulom — Web Designer &amp; Developer" />
+    <meta property="og:description" content="Website design, front-end development, e-commerce, CRM, and email campaign projects." />
+    <meta property="og:image" content="assets/joy-hulum-portrait.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>Jay Hulom — Web Designer &amp; Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,6 +17,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="noise" aria-hidden="true"></div>
     <div class="portrait-overlay" aria-hidden="true">
       <div class="hero-portrait">
@@ -24,10 +31,10 @@
           <img class="brand-logo" src="assets/joy-hulum-logo.png" alt="" />
           <span>Jay <em>Hulom</em></span>
         </a>
-        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-navigation">
           <span></span><span></span>
         </button>
-        <div class="nav-links">
+        <div class="nav-links" id="main-navigation">
           <a class="active" href="#about">About</a>
           <a href="#services">Services</a>
           <a href="#projects">Projects</a>
@@ -39,7 +46,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero container" id="home">
         <div class="hero-copy reveal">
           <p class="eyebrow">Hi, It’s <span>Jay</span></p>
@@ -265,7 +272,7 @@
                 <h3>Junk Punks</h3>
                 <p>Live client website — junk removal and hauling business site with booking and service pages.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Junk Punks project">Review Project</a>
+              <a class="project-review" href="https://www.junkpunks.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Junk Punks website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels">
               <div class="project-preview">
@@ -275,7 +282,7 @@
                 <h3>Sole Survivors</h3>
                 <p>Youth fitness program website featuring an eight-week movement challenge for kids.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Review the Sole Survivors project">Review Project</a>
+              <a class="project-review" href="https://thesolesurvivors.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Sole Survivors website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels">
               <div class="project-preview">
@@ -285,7 +292,7 @@
                 <h3>Compact Care Line</h3>
                 <p>Live client website — healthcare landing page with services, contact details, and an appointment section.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Compact Care Line project">Review Project</a>
+              <a class="project-review" href="https://compactcareline.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Compact Care Line website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="crm">
               <div class="project-preview">
@@ -295,7 +302,7 @@
                 <h3>Daily Driver Consulting</h3>
                 <p>Live client website — consulting business site with services, contact information, and booking.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Daily Driver Consulting project">Review Project</a>
+              <a class="project-review" href="https://dailydriverconsulting.biz/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Daily Driver Consulting website">Visit Project</a>
             </article>
             <div class="more-projects-heading" hidden><p>More Live Client Websites</p></div>
             <article class="project-card reveal" data-categories="funnels" data-extra="true" hidden>
@@ -306,7 +313,7 @@
                 <h3>Yvonne Tovar</h3>
                 <p>Live client website — real estate site with listings, home search, and contact / booking.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Yvonne Tovar project">Review Project</a>
+              <a class="project-review" href="https://yvonnetovar.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Yvonne Tovar website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="crm" data-extra="true" hidden>
               <div class="project-preview">
@@ -316,7 +323,7 @@
                 <h3>Cynergists</h3>
                 <p>Live client website — CRM and AI business platform with product showcase and sign-up.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Cynergists project">Review Project</a>
+              <a class="project-review" href="https://cynergists.ai/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Cynergists website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels crm" data-extra="true" hidden>
               <div class="project-preview">
@@ -326,7 +333,7 @@
                 <h3>Trusted Tax Ally</h3>
                 <p>Live client website — strategic tax counsel and advisory services with consultation booking.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Trusted Tax Ally project">Review Project</a>
+              <a class="project-review" href="https://trustedtaxally.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Trusted Tax Ally website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels crm" data-extra="true" hidden>
               <div class="project-preview">
@@ -336,7 +343,7 @@
                 <h3>Unchain3d</h3>
                 <p>Live client website — AI online presence platform with services and a free audit call to action.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Unchain3d project">Review Project</a>
+              <a class="project-review" href="https://unchain3d.io/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Unchain3d website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels" data-extra="true" hidden>
               <div class="project-preview">
@@ -346,7 +353,7 @@
                 <h3>Primus University</h3>
                 <p>Live client website — university and theology site with academic, admission, and application details.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Primus University project">Review Project</a>
+              <a class="project-review" href="https://primusuniversity.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Primus University website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels" data-extra="true" hidden>
               <div class="project-preview">
@@ -356,7 +363,7 @@
                 <h3>James Saville</h3>
                 <p>Live client website — mortgage and lending site with loan analysis and contact details.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the James Saville project">Review Project</a>
+              <a class="project-review" href="https://jamessaville.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the James Saville website">Visit Project</a>
             </article>
             <article class="project-card reveal" data-categories="funnels email" data-extra="true" hidden>
               <div class="project-preview">
@@ -366,7 +373,7 @@
                 <h3>Heartnomics</h3>
                 <p>Live client website — leadership and organizational transformation site with details and courses.</p>
               </div>
-              <a class="project-review" href="#contact" aria-label="Contact Jay about the Heartnomics project">Review Project</a>
+              <a class="project-review" href="https://heartnomics.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Heartnomics website">Visit Project</a>
             </article>
           </div>
           <div class="projects-more reveal">
@@ -575,10 +582,10 @@
                   <span class="contact-card-copy"><span class="contact-card-label">Direct Email</span><strong>jayhulom7@gmail.com</strong></span>
                   <span class="contact-card-icon" aria-hidden="true">↗</span>
                 </a>
-                <article class="contact-card reveal">
+                <a class="contact-card reveal" href="https://drive.google.com/file/d/18lhhR9nr5ln5B4-8hKZEkOupOyWai0cf/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                   <span class="contact-card-copy"><span class="contact-card-label">Resume</span><strong>View Resume — Jay Hulom</strong></span>
                   <span class="contact-card-icon" aria-hidden="true">↗</span>
-                </article>
+                </a>
                 <article class="contact-card contact-location reveal">
                   <span class="contact-card-copy"><span class="contact-card-label">Location &amp; Availability</span><strong>Cebu City, Philippines</strong><span class="contact-availability">Available for remote opportunities worldwide</span></span>
                   <span class="availability-light" aria-hidden="true"></span>

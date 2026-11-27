@@ -1,29 +1,51 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
-menuToggle.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(open));
-});
-
-document.querySelectorAll(".nav-links a").forEach((link) => {
-  link.addEventListener("click", () => {
+if (menuToggle && navLinks) {
+  const closeMenu = () => {
     navLinks.classList.remove("open");
     menuToggle.setAttribute("aria-expanded", "false");
+  };
+
+  menuToggle.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(open));
   });
-});
 
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) entry.target.classList.add("visible");
-    });
-  },
-  { threshold: 0.12 }
-);
+  document.querySelectorAll(".nav-links a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
 
-document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-document.getElementById("year").textContent = new Date().getFullYear();
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!navLinks.classList.contains("open")) return;
+    if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) closeMenu();
+  });
+}
+
+const revealElements = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+  revealElements.forEach((element) => observer.observe(element));
+} else {
+  revealElements.forEach((element) => element.classList.add("visible"));
+}
+
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
 const contactForm = document.querySelector("#contact-form");
 const contactFormStatus = document.querySelector("#contact-form-status");
@@ -191,7 +213,10 @@ document.addEventListener("keydown", (event) => {
 const sections = [...document.querySelectorAll("main section[id]")];
 const navItems = [...document.querySelectorAll(".nav-links a")];
 window.addEventListener("scroll", () => {
-  const current = sections.findLast((section) => window.scrollY >= section.offsetTop - 140);
+  let current = null;
+  sections.forEach((section) => {
+    if (window.scrollY >= section.offsetTop - 140) current = section;
+  });
   if (!current) return;
   navItems.forEach((item) => item.classList.toggle("active", item.hash === `#${current.id}`));
 });
