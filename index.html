@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jay Hulom — website designer and front-end developer" />
+    <title>Jay Hulom — Web Designer &amp; Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="portrait-overlay" aria-hidden="true">
+      <div class="hero-portrait">
+        <img class="portrait-home-image" src="assets/joy-hulum-portrait.png" alt="" />
+        <img class="portrait-about-image" src="assets/joy-hulum-about-portrait.png" alt="" />
+      </div>
+    </div>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Jay Hulom home">
+          <img class="brand-logo" src="assets/joy-hulum-logo.png" alt="" />
+          <span>Jay <em>Hulom</em></span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a class="active" href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Tech Stack</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="nav-contact" href="#contact">Contact Me</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hi, It’s <span>Jay</span></p>
+          <h1>I Design &amp; Build<br /><span class="hero-highlight">Modern Websites</span><br />That Perform.</h1>
+          <p class="hero-lede">I’m a Website Designer and Front-End Developer specializing in responsive websites, e-commerce experiences, and conversion-focused digital solutions. I combine creative design with practical development to build modern, user-friendly digital experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Projects</a>
+            <a class="button button-primary" href="https://drive.google.com/file/d/18lhhR9nr5ln5B4-8hKZEkOupOyWai0cf/view?usp=sharing" target="_blank" rel="noopener noreferrer">View My Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-art" id="hero-portrait-slot" aria-hidden="true"></div>
+      </section>
+
+      <section class="about container" id="about">
+        <div class="about-layout">
+          <div class="hero-art about-art" id="about-portrait-slot" aria-hidden="true"></div>
+          <div class="about-copy">
+            <div class="section-heading reveal">
+              <h2>About <span>Me</span></h2>
+            </div>
+            <p class="reveal">I’m Jay Hulom, a Website Designer and Front-End Developer based in Cebu City, Philippines. With approximately four years of experience across the digital marketing industry and hands-on website development, I bring a practical understanding of how design, usability, and technical execution work together.</p>
+            <p class="reveal">Rather than treating web design as purely visual, I focus on building responsive websites, customizing e-commerce storefronts, and structuring lead-capture systems that make sense for real users and business workflows.</p>
+            <a class="button button-primary reveal" href="#contact">Read More</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container service-container">
+          <div class="section-heading services-heading reveal">
+            <p class="section-kicker">Core capabilities</p>
+            <h2>Services Tailored for<br /><span>Modern Digital Growth</span></h2>
+            <p class="services-intro">Focused on clean front-end architecture, conversion-ready e-commerce stores, and practical CRM automation systems built for reliability.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" /></svg>
+                </span>
+                <span class="service-badge">Primary specialization</span>
+              </div>
+              <h3>Website Design &amp; Development</h3>
+              <p>End-to-end design and front-end development of fast, responsive, and accessible websites tailored to business goals.</p>
+              <ul>
+                <li>Responsive website development</li>
+                <li>Modern UI/UX implementation</li>
+                <li>Landing page development</li>
+                <li>Website customization</li>
+                <li>Website maintenance &amp; updates</li>
+              </ul>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8ZM9 8a3 3 0 0 1 6 0" /><path d="M9 12v2m6-2v2" /></svg>
+                </span>
+                <span class="service-index">02 / E-commerce</span>
+              </div>
+              <h3>E-commerce Development</h3>
+              <p>Building clean, intuitive online shopping experiences that streamline product discovery and mobile checkout usability.</p>
+              <ul>
+                <li>Shopify store customization</li>
+                <li>Product page development</li>
+                <li>Store layout optimization</li>
+                <li>Responsive e-commerce design</li>
+              </ul>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5" /><path d="M5.5 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 12.5-3" /></svg>
+                </span>
+                <span class="service-index">03 / Automation</span>
+              </div>
+              <h3>CRM &amp; Marketing Automation</h3>
+              <p>Connecting front-end lead capture funnels with structured CRM pipelines and automated customer follow-up sequences.</p>
+              <ul>
+                <li>GoHighLevel setup and customization</li>
+                <li>Funnel development</li>
+                <li>Workflow automation</li>
+                <li>Lead capture forms &amp; email campaign setup</li>
+              </ul>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+                </span>
+                <span class="service-index">04 / Email design</span>
+              </div>
+              <h3>Email Design &amp; Campaigns</h3>
+              <p>Crafting brand-consistent, mobile-responsive email templates designed for clarity across desktop and mobile mail clients.</p>
+              <ul>
+                <li>Professional email templates</li>
+                <li>Responsive email design</li>
+                <li>Marketing campaign layouts</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="container projects-inner">
+          <div class="projects-heading reveal">
+            <h2>Projects</h2>
+          </div>
+          <div class="project-filters reveal" role="group" aria-label="Filter projects">
+            <button class="project-filter active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+            <button class="project-filter" type="button" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
+            <button class="project-filter" type="button" data-filter="funnels" aria-pressed="false">Funnels &amp; Landing Pages</button>
+            <button class="project-filter" type="button" data-filter="crm" aria-pressed="false">CRM &amp; Automation</button>
+            <button class="project-filter" type="button" data-filter="email" aria-pressed="false">Email Design</button>
+          </div>
+          <p class="project-count" aria-live="polite">Showing 4 of 11 projects</p>
+          <section class="crm-detail" hidden aria-labelledby="crm-detail-title">
+            <button class="crm-detail-close" type="button" aria-label="Close CRM workflow details">×</button>
+            <p class="crm-detail-kicker">02 / CRM workflows</p>
+            <h2 id="crm-detail-title">Full <span>GoHighLevel</span> CRM setup,<br />configured end to end.</h2>
+            <p class="crm-detail-description">Twenty-two production automations from live GoHighLevel subaccounts cover lead capture, onboarding, sales follow-up, and internal operations. Every workflow is built, wired, and tested inside GHL.</p>
+            <p class="crm-detail-focus">GoHighLevel workflows &amp; automations</p>
+            <div class="crm-workflow-gallery">
+              <figure>
+                <img src="assets/crm-workflows/booking-completion.png" alt="GoHighLevel Booking Completion automation workflow" loading="lazy" decoding="async" />
+                <figcaption>Booking Completion</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/lead-completed.png" alt="GoHighLevel Lead Completed automation workflow" loading="lazy" decoding="async" />
+                <figcaption>Lead Completed</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/final-application-survey.png" alt="GoHighLevel Final Application Survey automation workflow" loading="lazy" decoding="async" />
+                <figcaption>Final Application Survey</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/appointment-reminder.png" alt="GoHighLevel appointment reminder SMS and email workflow" loading="lazy" decoding="async" />
+                <figcaption>Appointment Reminder SMS / Email</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/coach-workflow-start.png" alt="GoHighLevel online coaches workflow setup" loading="lazy" decoding="async" />
+                <figcaption>Online Coaches Workflow Setup</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/coach-workflow-branches.png" alt="GoHighLevel online coaches workflow branches" loading="lazy" decoding="async" />
+                <figcaption>Workflow Branches</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/coach-workflow-details.png" alt="GoHighLevel online coaches workflow automation details" loading="lazy" decoding="async" />
+                <figcaption>Workflow Automation Details</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/crm-workflows/online-coaches-workflow.png" alt="GoHighLevel online coaches CRM automation workflow" loading="lazy" decoding="async" />
+                <figcaption>Online Coaches CRM Automations</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="crm-detail email-detail" hidden aria-labelledby="email-detail-title">
+            <button class="crm-detail-close email-detail-close" type="button" aria-label="Close email design details">×</button>
+            <p class="crm-detail-kicker">Email Design &amp; Campaigns</p>
+            <h2 id="email-detail-title">On-brand emails, built to convert.</h2>
+            <p class="crm-detail-description">On-brand email designs, newsletter sequences and broadcast campaigns across e-commerce, wellness, beauty and lifestyle brands.</p>
+            <div class="email-marquee email-marquee-top" aria-hidden="true">
+              <div class="email-marquee-track email-marquee-left">
+                <div class="email-marquee-group">
+                  <span>Launch sequence</span><span>E-commerce welcome</span><span>Wellness newsletter</span><span>Win-back campaign</span><span>Beauty launch</span><span>Lifestyle broadcast</span><span>Abandoned cart</span>
+                </div>
+                <div class="email-marquee-group" aria-hidden="true">
+                  <span>Launch sequence</span><span>E-commerce welcome</span><span>Wellness newsletter</span><span>Win-back campaign</span><span>Beauty launch</span><span>Lifestyle broadcast</span><span>Abandoned cart</span>
+                </div>
+              </div>
+            </div>
+            <div class="email-gallery" aria-label="Email campaign design examples">
+              <div class="email-gallery-rail">
+                <div class="email-gallery-group">
+                  <figure><img src="assets/email-design/daily-driver-consulting.jpg" alt="Daily Driver Consulting email campaign" loading="lazy" decoding="async" /><figcaption>Daily Driver Consulting</figcaption></figure>
+                  <figure><img src="assets/email-design/halfway-through-the-year.jpg" alt="Halfway Through the Year newsletter" loading="lazy" decoding="async" /><figcaption>Halfway Through The Year</figcaption></figure>
+                  <figure><img src="assets/email-design/compact-care-line.jpg" alt="Compact Care Line email campaign" loading="lazy" decoding="async" /><figcaption>Compact Care</figcaption></figure>
+                  <figure><img src="assets/email-design/hanna-bauer.jpg" alt="Hanna Bauer leadership campaign" loading="lazy" decoding="async" /><figcaption>Hanna Bauer</figcaption></figure>
+                  <figure><img src="assets/email-design/marina-realty.jpg" alt="Marina Realty San Francisco newsletter" loading="lazy" decoding="async" /><figcaption>Marina Realty</figcaption></figure>
+                  <figure><img src="assets/email-design/yvonne-tovar.jpg" alt="Yvonne Tovar real estate campaign" loading="lazy" decoding="async" /><figcaption>Yvonne Tovar</figcaption></figure>
+                  <figure><img src="assets/email-design/primus-university.jpg" alt="Primus University of Theology campaign" loading="lazy" decoding="async" /><figcaption>Primus University</figcaption></figure>
+                  <figure><img src="assets/email-design/james-saville.jpg" alt="James Saville mortgage campaign" loading="lazy" decoding="async" /><figcaption>James Saville</figcaption></figure>
+                  <figure><img src="assets/email-design/trusted-tax-ally.jpg" alt="Trusted Tax Ally email campaign" loading="lazy" decoding="async" /><figcaption>Trusted Tax Ally</figcaption></figure>
+                  <figure><img src="assets/email-design/junk-punks.jpg" alt="Junk Punks email campaign" loading="lazy" decoding="async" /><figcaption>Junk Punks</figcaption></figure>
+                  <figure><img src="assets/email-design/the-sale-survivors.jpg" alt="The Sale Survivors campaign" loading="lazy" decoding="async" /><figcaption>The Sale Survivors</figcaption></figure>
+                  <figure aria-hidden="true"><img src="assets/email-design/daily-driver-consulting.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Daily Driver Consulting</figcaption></figure>
+                </div>
+                <div class="email-gallery-group" aria-hidden="true">
+                  <figure><img src="assets/email-design/daily-driver-consulting.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Daily Driver Consulting</figcaption></figure>
+                  <figure><img src="assets/email-design/halfway-through-the-year.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Halfway Through The Year</figcaption></figure>
+                  <figure><img src="assets/email-design/compact-care-line.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Compact Care</figcaption></figure>
+                  <figure><img src="assets/email-design/hanna-bauer.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Hanna Bauer</figcaption></figure>
+                  <figure><img src="assets/email-design/marina-realty.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Marina Realty</figcaption></figure>
+                  <figure><img src="assets/email-design/yvonne-tovar.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Yvonne Tovar</figcaption></figure>
+                  <figure><img src="assets/email-design/primus-university.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Primus University</figcaption></figure>
+                  <figure><img src="assets/email-design/james-saville.jpg" alt="" loading="lazy" decoding="async" /><figcaption>James Saville</figcaption></figure>
+                  <figure><img src="assets/email-design/trusted-tax-ally.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Trusted Tax Ally</figcaption></figure>
+                  <figure><img src="assets/email-design/junk-punks.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Junk Punks</figcaption></figure>
+                  <figure><img src="assets/email-design/daily-driver-consulting.jpg" alt="" loading="lazy" decoding="async" /><figcaption>Daily Driver Consulting</figcaption></figure>
+                  <figure><img src="assets/email-design/the-sale-survivors.jpg" alt="" loading="lazy" decoding="async" /><figcaption>The Sale Survivors</figcaption></figure>
+                </div>
+              </div>
+            </div>
+            <div class="email-marquee email-marquee-bottom" aria-hidden="true">
+              <div class="email-marquee-track email-marquee-right">
+                <div class="email-marquee-group">
+                  <span>Reactivation</span><span>Booking reminder</span><span>Product drop</span><span>Newsletter sequence</span><span>Sale follow-up</span><span>Referral request</span><span>Customer story</span>
+                </div>
+                <div class="email-marquee-group" aria-hidden="true">
+                  <span>Reactivation</span><span>Booking reminder</span><span>Product drop</span><span>Newsletter sequence</span><span>Sale follow-up</span><span>Referral request</span><span>Customer story</span>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="project-grid" id="project-grid">
+            <article class="project-card reveal" data-categories="funnels">
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/junk-punks.jpg" alt="Junk Punks website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Junk Punks</h3>
+                <p>Live client website — junk removal and hauling business site with booking and service pages.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Junk Punks project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels">
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/sole-survivors.jpg" alt="Sole Survivors website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Sole Survivors</h3>
+                <p>Youth fitness program website featuring an eight-week movement challenge for kids.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Review the Sole Survivors project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels">
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/compact-care-line.jpg" alt="Compact Care Gear website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Compact Care Line</h3>
+                <p>Live client website — healthcare landing page with services, contact details, and an appointment section.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Compact Care Line project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="crm">
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/daily-driver-consulting.jpg" alt="Daily Driver Consulting website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Daily Driver Consulting</h3>
+                <p>Live client website — consulting business site with services, contact information, and booking.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Daily Driver Consulting project">Review Project</a>
+            </article>
+            <div class="more-projects-heading" hidden><p>More Live Client Websites</p></div>
+            <article class="project-card reveal" data-categories="funnels" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/yvonne-tovar.jpg" alt="Yvonne Tovar real estate website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Yvonne Tovar</h3>
+                <p>Live client website — real estate site with listings, home search, and contact / booking.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Yvonne Tovar project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="crm" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/cynergists.jpg" alt="Cynergists website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Cynergists</h3>
+                <p>Live client website — CRM and AI business platform with product showcase and sign-up.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Cynergists project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels crm" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/trusted-tax-ally.jpg" alt="Trusted Tax Ally website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Trusted Tax Ally</h3>
+                <p>Live client website — strategic tax counsel and advisory services with consultation booking.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Trusted Tax Ally project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels crm" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/unchain3d.jpg" alt="Unchain3d website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Unchain3d</h3>
+                <p>Live client website — AI online presence platform with services and a free audit call to action.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Unchain3d project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/primus-university.jpg" alt="Primus University of Theology website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Primus University</h3>
+                <p>Live client website — university and theology site with academic, admission, and application details.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Primus University project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/james-saville.jpg" alt="James Saville mortgage website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>James Saville</h3>
+                <p>Live client website — mortgage and lending site with loan analysis and contact details.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the James Saville project">Review Project</a>
+            </article>
+            <article class="project-card reveal" data-categories="funnels email" data-extra="true" hidden>
+              <div class="project-preview">
+                <img src="assets/project-thumbnails/heartnomics.jpg" alt="Heartnomics website homepage" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-card-copy">
+                <h3>Heartnomics</h3>
+                <p>Live client website — leadership and organizational transformation site with details and courses.</p>
+              </div>
+              <a class="project-review" href="#contact" aria-label="Contact Jay about the Heartnomics project">Review Project</a>
+            </article>
+          </div>
+          <div class="projects-more reveal">
+            <button class="button button-primary projects-more-toggle" type="button" aria-expanded="false" aria-controls="project-grid">View More Projects</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="tech-stack" id="skills">
+        <div class="container tech-stack-inner">
+          <div class="tech-stack-heading reveal">
+            <p class="section-kicker">Tools &amp; Technologies</p>
+            <h2>Technical Stack &amp;<br />Platforms</h2>
+            <p>The core front-end technologies, CMS, e-commerce platforms, and CRM tools I actively work with to build and maintain digital products.</p>
+          </div>
+          <div class="tech-stack-grid">
+            <article class="tech-card reveal">
+              <div class="tech-card-heading">
+                <h3>Frontend<br />Development</h3>
+                <span>06 Tools</span>
+              </div>
+              <div class="tech-items tech-items-grid">
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14l-1.3 16L12 21l-5.7-2L5 3Z" /><path d="M8 7h8l-.4 3H9l.3 2.5h5.8l-.4 3-2.7.8-2.7-.8-.2-1.5" /></svg>
+                  <span>HTML5</span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14l-1.3 16L12 21l-5.7-2L5 3Z" /><path d="M8 7h8l-.4 3H9l.3 2.5h5.8l-.4 3-2.7.8-2.7-.8" /></svg>
+                  <span>CSS3</span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2" /><text x="6" y="16" fill="currentColor" stroke="none" font-size="9" font-weight="700">JS</text></svg>
+                  <span>JavaScript</span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2" /><ellipse cx="12" cy="12" rx="10" ry="4.3" /><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(120 12 12)" /></svg>
+                  <span>React</span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 18 4M10 4h8v8" /><path d="M5 6v12h5" /></svg>
+                  <span>Next.js</span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.4-3.3 5.2-3.3 8.3 0 2.3 2.4 4.4 2.4 7 0-2.5 4-5.3 4-8 0-2.5-2.4-4.7-2.4-7.3 0" /><path d="M4 15c2.4-3.3 5.2-3.3 8.3 0 2.3 2.4 4.4 2.4 7 0" /></svg>
+                  <span>Tailwind CSS</span>
+                </div>
+              </div>
+            </article>
+            <article class="tech-card reveal">
+              <div class="tech-card-heading">
+                <h3>Website<br />Platforms</h3>
+                <span>03 Platforms</span>
+              </div>
+              <div class="tech-items">
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z" /><path d="M9 8a3 3 0 0 1 6 0" /></svg>
+                  <span class="tech-item-copy"><strong>Shopify</strong><small>E-commerce &amp; Themes</small></span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m7 8 2.5 8L12 10l2.5 6L17 8" /></svg>
+                  <span class="tech-item-copy"><strong>WordPress</strong><small>CMS &amp; Custom Layouts</small></span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.1 6.9L21 12l-6.9 2.1L12 21l-2.1-6.9L3 12l6.9-2.1L12 3Z" /><path d="m19 3 .7 2.3L22 6l-2.3.7L19 9l-.7-2.3L16 6l2.3-.7L19 3Z" /></svg>
+                  <span class="tech-item-copy"><strong>Wix / Web Studio</strong><small>Visual Web Builds</small></span>
+                </div>
+              </div>
+            </article>
+            <article class="tech-card reveal">
+              <div class="tech-card-heading">
+                <h3>CRM &amp; Marketing</h3>
+                <span>03 Systems</span>
+              </div>
+              <div class="tech-items">
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2" /><circle cx="18" cy="7" r="2" /><circle cx="12" cy="18" r="2" /><path d="m8 7 8-1m1.3 3.8-4 6.4M10.7 16 7 8" /></svg>
+                  <span class="tech-item-copy"><strong>GoHighLevel</strong><small>Funnels &amp; Pipelines</small></span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+                  <span class="tech-item-copy"><strong>Email Marketing</strong><small>Responsive Templates</small></span>
+                </div>
+                <div class="tech-item">
+                  <svg class="tech-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-13h-7l1-7Z" /></svg>
+                  <span class="tech-item-copy"><strong>Marketing Automation</strong><small>Lead Workflows</small></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process" id="process">
+        <div class="container process-inner">
+          <div class="process-heading reveal">
+            <p class="section-kicker">How I Work</p>
+            <h2>My Development<br />Process</h2>
+            <p>A clear, structured four-stage workflow designed to keep projects organized from initial scope to final launch.</p>
+          </div>
+          <ol class="process-steps">
+            <li class="process-step reveal">
+              <span class="process-step-number">01</span>
+              <h3>Discovery &amp; Planning</h3>
+              <p>Understanding project requirements, target audience, content structure and functional goals before writing code.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="process-step-number">02</span>
+              <h3>Design &amp; Structure</h3>
+              <p>Creating clean layouts, clear visual hierarchy, and user-friendly interfaces aligned with your brand identity.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="process-step-number">03</span>
+              <h3>Development</h3>
+              <p>Building responsive, maintainable, and functional website experiences across modern front-end and CMS platforms.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="process-step-number">04</span>
+              <h3>Testing &amp; Optimization</h3>
+              <p>Checking cross-device responsiveness, form functionality, accessibility, usability, and overall visual quality.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="work-experience" id="experience">
+        <div class="container experience-inner">
+          <div class="experience-heading reveal">
+            <h2>Work Experience</h2>
+            <p>From frontend builds to full-stack client work — shipping real websites for real businesses.</p>
+          </div>
+          <div class="experience-timeline">
+            <span class="experience-light" aria-hidden="true"></span>
+            <ol class="experience-list">
+              <li class="experience-item reveal">
+                <article class="experience-card">
+                  <p class="experience-year">2025</p>
+                  <h3>Cynergists.ai</h3>
+                  <p class="experience-role">Website Builder / Design Automation Crew @ Cynergists.ai</p>
+                  <ul>
+                    <li>Built and designed websites using builder tools.</li>
+                    <li>Set up design automation and CRM workflows to streamline lead capture and follow-ups.</li>
+                    <li>Maintained consistent branding across website pages and automation assets.</li>
+                  </ul>
+                </article>
+              </li>
+              <li class="experience-item reveal">
+                <article class="experience-card">
+                  <p class="experience-year">2025</p>
+                  <h3>Kimble Wealth</h3>
+                  <p class="experience-role">Website Builder / Designer / Client Support @ KimbleWealth.com</p>
+                  <ul>
+                    <li>Built and updated responsive website pages and landing pages.</li>
+                    <li>Created web graphics and digital content while maintaining consistent branding.</li>
+                  </ul>
+                </article>
+              </li>
+              <li class="experience-item reveal">
+                <article class="experience-card">
+                  <p class="experience-year">2024</p>
+                  <h3>Fire Fuel SEO</h3>
+                  <p class="experience-role">Website Builder / Creative Support @ FireFuelSEO.com</p>
+                  <ul>
+                    <li>Created and updated SEO-focused websites and landing pages.</li>
+                    <li>Improved page layout, content presentation, and mobile responsiveness.</li>
+                  </ul>
+                </article>
+              </li>
+              <li class="experience-item reveal">
+                <article class="experience-card">
+                  <p class="experience-year">2023</p>
+                  <h3>El Taco Bron</h3>
+                  <p class="experience-role">Website Builder / Multimedia Design Support @ ElTacosBron.com</p>
+                  <ul>
+                    <li>Updated website content and visual sections to maintain consistent branding.</li>
+                    <li>Created digital assets and edited promotional video content.</li>
+                  </ul>
+                </article>
+              </li>
+            </ol>
+          </div>
+          <div class="certifications reveal">
+            <p class="certifications-kicker">Certifications</p>
+            <div class="certifications-grid">
+              <article class="certification-card">
+                <h3>Digital Marketing Certification — Domintion Creative (2022)</h3>
+                <p>SEO, Social Media Marketing, Content Strategy &amp; Paid Ads</p>
+              </article>
+              <article class="certification-card">
+                <h3>Website Funnel Certification — Elite Creatives (2022)</h3>
+                <p>Landing Page Design, Sales Funnel Building, Lead Capture &amp; Conversion Optimization</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-inner">
+          <div class="contact-grid">
+            <div class="contact-copy reveal">
+              <p class="section-kicker">08 / Get in Touch</p>
+              <h2>Have a Project in Mind?<br /><span>Let’s Build Something Great.</span></h2>
+              <p class="contact-intro">Open to remote Front-End Developer, Website Developer, Shopify Developer, and Website Designer roles, as well as select freelance web projects.</p>
+              <div class="contact-cards">
+                <a class="contact-card reveal" href="mailto:jayhulom7@gmail.com">
+                  <span class="contact-card-copy"><span class="contact-card-label">Direct Email</span><strong>jayhulom7@gmail.com</strong></span>
+                  <span class="contact-card-icon" aria-hidden="true">↗</span>
+                </a>
+                <article class="contact-card reveal">
+                  <span class="contact-card-copy"><span class="contact-card-label">Resume</span><strong>View Resume — Jay Hulom</strong></span>
+                  <span class="contact-card-icon" aria-hidden="true">↗</span>
+                </article>
+                <article class="contact-card contact-location reveal">
+                  <span class="contact-card-copy"><span class="contact-card-label">Location &amp; Availability</span><strong>Cebu City, Philippines</strong><span class="contact-availability">Available for remote opportunities worldwide</span></span>
+                  <span class="availability-light" aria-hidden="true"></span>
+                </article>
+              </div>
+            </div>
+            <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/ajax/jayhulom7@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New portfolio inquiry" />
+              <div class="contact-field">
+                <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Alex Rivera" required />
+              </div>
+              <div class="contact-field">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="alex@company.com" required />
+              </div>
+              <div class="contact-field">
+                <label for="contact-inquiry">Inquiry Type</label>
+                <select id="contact-inquiry" name="inquiry">
+                  <option>Remote Role / Hiring Opportunity</option>
+                  <option>Website Design or Development</option>
+                  <option>Shopify / E-commerce Project</option>
+                  <option>CRM or Marketing Automation</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="contact-field">
+                <label for="contact-message">Project Details or Role Information <span aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Tell me a bit about your website goals, timeline, or open position..." required></textarea>
+              </div>
+              <button class="button button-primary contact-submit" type="submit"><span aria-hidden="true">↗</span> <span class="contact-submit-label">Send Message</span></button>
+              <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container">
+      <div class="footer-brand">
+        <img src="assets/joy-hulum-logo.png" alt="" />
+        <p>© <span id="year"></span> Jay Hulom</p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/jay-hulom-648588437/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.6H2.1V22h3.1V8.6ZM3.65 2A1.8 1.8 0 1 0 3.7 5.6a1.8 1.8 0 0 0-.05-3.6ZM22 14.3c0-4-2.1-5.9-4.9-5.9a4.2 4.2 0 0 0-3.8 2.1V8.6h-3V22h3.1v-6.6c0-1.7.3-3.4 2.5-3.4s2.2 2 2.2 3.5V22h3.1l.8-7.7Z" /></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/jayhulom7-sys" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.21 1.16-2.99-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.13-1.44 3.08-1.14 3.08-1.14.61 1.54.23 2.68.11 2.96.72.78 1.16 1.77 1.16 2.99 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9Z" /></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.onlinejobs.ph/jobseekers/info/5358428" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v13h-17zM8 7.5V5.8A2.3 2.3 0 0 1 10.3 3.5h3.4A2.3 2.3 0 0 1 16 5.8v1.7M3.5 12h17M10 12v2h4v-2" /></svg>
+          <span>OnlineJobs.ph</span>
+        </a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
