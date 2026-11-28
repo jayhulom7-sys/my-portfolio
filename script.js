@@ -26,6 +26,39 @@ if (menuToggle && navLinks) {
   });
 }
 
+const themeToggle = document.querySelector(".theme-toggle");
+if (themeToggle) {
+  const themeLabel = themeToggle.querySelector(".theme-label");
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+
+  const setNightMode = (enabled, persist = false) => {
+    document.body.classList.toggle("night-mode", enabled);
+    themeToggle.setAttribute("aria-pressed", String(enabled));
+    themeToggle.setAttribute("aria-label", `Switch to ${enabled ? "day" : "night"} mode`);
+    if (themeLabel) themeLabel.textContent = enabled ? "Day mode" : "Night mode";
+    if (themeColor) themeColor.setAttribute("content", enabled ? "#080d18" : "#f4f2eb");
+
+    if (persist) {
+      try {
+        localStorage.setItem("portfolio-theme", enabled ? "night" : "day");
+      } catch (error) {
+        console.warn("Theme preference could not be saved:", error);
+      }
+    }
+  };
+
+  try {
+    setNightMode(localStorage.getItem("portfolio-theme") === "night");
+  } catch (error) {
+    console.warn("Theme preference could not be loaded:", error);
+    setNightMode(false);
+  }
+
+  themeToggle.addEventListener("click", () => {
+    setNightMode(!document.body.classList.contains("night-mode"), true);
+  });
+}
+
 const revealElements = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
