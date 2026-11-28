@@ -161,15 +161,11 @@ const projectCount = document.querySelector(".project-count");
 const crmDetail = document.querySelector(".crm-detail");
 const emailDetail = document.querySelector(".email-detail");
 const projectGrid = document.querySelector(".project-grid");
-const projectsMore = document.querySelector(".projects-more");
-const moreProjectsToggle = document.querySelector(".projects-more-toggle");
-const moreProjectsHeading = document.querySelector(".more-projects-heading");
 const crmFilter = document.querySelector('.project-filter[data-filter="crm"]');
 const emailFilter = document.querySelector('.project-filter[data-filter="email"]');
 const crmImageCount = crmDetail.querySelectorAll(".crm-workflow-gallery img").length;
 const emailImageCount = emailDetail.querySelectorAll(".email-gallery-group:not([aria-hidden]) figure:not([aria-hidden]) img").length;
 let activeProjectFilter = "all";
-let moreProjectsExpanded = false;
 let crmDetailsOpen = false;
 let emailDetailsOpen = false;
 
@@ -181,20 +177,14 @@ const renderProjects = () => {
 
   projectCards.forEach((card) => {
     const categories = card.dataset.categories.split(/\s+/);
-    const inExpandedSet = moreProjectsExpanded || !card.dataset.extra;
     const matchesFilter = activeProjectFilter === "all" || categories.includes(activeProjectFilter);
-    const visible = inExpandedSet && matchesFilter;
-    card.hidden = !visible;
-    if (visible) visibleCount += 1;
+    card.hidden = !matchesFilter;
+    if (matchesFilter) visibleCount += 1;
   });
 
-  moreProjectsHeading.hidden = !moreProjectsExpanded || showProjectDetails;
   crmDetail.hidden = !showCrmDetails;
   emailDetail.hidden = !showEmailDetails;
   projectGrid.hidden = showProjectDetails;
-  projectsMore.hidden = showProjectDetails;
-  moreProjectsToggle.textContent = moreProjectsExpanded ? "Show Fewer Projects" : "View More Projects";
-  moreProjectsToggle.setAttribute("aria-expanded", String(moreProjectsExpanded));
   projectCount.textContent = showCrmDetails
     ? `Showing ${crmImageCount} CRM workflow images`
     : showEmailDetails
@@ -228,11 +218,6 @@ projectFilters.forEach((button) => {
 
     renderProjects();
   });
-});
-
-moreProjectsToggle.addEventListener("click", () => {
-  moreProjectsExpanded = !moreProjectsExpanded;
-  renderProjects();
 });
 
 crmDetail.querySelector(".crm-detail-close").addEventListener("click", closeCrmDetails);

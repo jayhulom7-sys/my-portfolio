@@ -451,7 +451,7 @@ body.night-mode .menu-toggle span { background: #fff; }
 }
 .project-filter:hover { transform: translateY(-2px); }
 .project-filter.active { border-color: transparent; background: linear-gradient(110deg, var(--coral), var(--orange)); color: #fff; box-shadow: 0 5px 16px rgba(255,91,20,.25); }
-.project-filter:focus-visible, .project-review:focus-visible, .projects-more-toggle:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.project-filter:focus-visible, .project-review:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
 .project-count { margin: 12px 0 16px; color: #777c78; font-size: 13px; text-align: center; }
 .crm-detail {
   position: relative;
@@ -462,7 +462,7 @@ body.night-mode .menu-toggle span { background: #fff; }
   background: #0b0c0d;
   color: #f6f5ef;
 }
-.crm-detail[hidden], .project-grid[hidden], .projects-more[hidden] { display: none; }
+.crm-detail[hidden], .project-grid[hidden] { display: none; }
 .crm-detail-close {
   position: absolute;
   top: 10px;
@@ -510,9 +510,6 @@ body.night-mode .menu-toggle span { background: #fff; }
 @keyframes email-marquee-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 @keyframes email-gallery-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .project-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.more-projects-heading { grid-column: 1 / -1; padding: 18px 0 2px; color: var(--orange); text-align: center; }
-.more-projects-heading[hidden] { display: none; }
-.more-projects-heading p { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; }
 .project-card {
   display: flex;
   min-width: 0;
@@ -589,10 +586,6 @@ body.night-mode .menu-toggle span { background: #fff; }
 .project-card-copy p { margin: 0; color: #d7d8d6; font-size: 14px; line-height: 1.65; }
 .project-review { align-self: center; margin-top: auto; padding: 8px 16px; border-radius: 22px; background: linear-gradient(110deg, var(--coral), var(--orange)); color: #fff; font-size: 12px; font-weight: 700; box-shadow: 0 4px 13px rgba(255,91,20,.24); transition: transform .2s ease, box-shadow .2s ease; }
 .project-review:hover { transform: translateY(-2px); box-shadow: 0 7px 17px rgba(255,91,20,.36); }
-.projects-more { margin-top: 24px; text-align: center; }
-.projects-more .button { height: 44px; padding-inline: 22px; border-radius: 24px; font-size: 13px; }
-.projects-more-toggle { border: 0; font-family: inherit; cursor: pointer; }
-
 .tech-stack { padding: 56px 0 60px; background: transparent; color: var(--ink); }
 .tech-stack-inner { max-width: 1180px; }
 .tech-stack-heading { max-width: 520px; margin-bottom: 28px; }
