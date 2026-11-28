@@ -186,7 +186,7 @@ a { color: inherit; text-decoration: none; }
   isolation: isolate;
   overflow: hidden;
   background: transparent;
-  padding: 72px 0 64px;
+  padding: 88px 0 80px;
 }
 .about::before, .about::after {
   content: "";
@@ -227,13 +227,13 @@ a { color: inherit; text-decoration: none; }
 }
 .section-heading h2 span { color: #9b9e98; }
 .section-kicker { color: #777c78; }
-.about-layout { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 46px; align-items: center; }
-.about-art { width: min(100%, 360px); justify-self: start; }
+.about-layout { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 64px; align-items: center; }
+.about-art { width: min(100%, 440px); justify-self: start; }
 .about-copy { position: relative; z-index: 1; }
-.about-copy .section-heading h2 { margin: 0; font-size: clamp(38px, 4.2vw, 52px); line-height: 1.05; letter-spacing: -2.5px; }
+.about-copy .section-heading h2 { margin: 0; font-size: clamp(48px, 5vw, 60px); line-height: 1.05; letter-spacing: -3px; }
 .about-copy .section-heading h2 span { color: var(--orange); }
-.about-copy > p { margin: 16px 0 0; color: #55595d; font-size: 12px; line-height: 1.75; }
-.about-copy .button { height: 42px; margin-top: 22px; padding: 0 23px; border-radius: 24px; font-size: 11px; }
+.about-copy > p { margin: 20px 0 0; color: #55595d; font-size: clamp(14px, 1.25vw, 16px); line-height: 1.8; }
+.about-copy .button { height: 48px; margin-top: 28px; padding: 0 28px; border-radius: 24px; font-size: 13px; }
 .services {
   background: transparent;
   padding: 58px 0 64px;
@@ -814,7 +814,7 @@ footer::after {
   .hero h1 { font-size: clamp(42px, 8vw, 56px); letter-spacing: -2.8px; }
   .hero-art { width: min(100%, 380px); height: auto; margin: 0 auto 28px; }
   .about-layout { grid-template-columns: 1fr; gap: 38px; }
-  .about-art { justify-self: center; }
+  .about-art { width: min(100%, 420px); justify-self: center; }
   .about-copy { width: min(100%, 640px); margin-inline: auto; }
   .service-container { max-width: 720px; }
   .tech-stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
