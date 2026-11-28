@@ -39,6 +39,26 @@ a { color: inherit; text-decoration: none; }
   position: fixed; inset: 0; z-index: 20; pointer-events: none; opacity: .025;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
 }
+.whatsapp-widget {
+  position: fixed;
+  z-index: 30;
+  right: 22px;
+  bottom: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 17px;
+  border-radius: 999px;
+  background: #20c766;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(13, 105, 54, .32);
+  font-size: 14px;
+  font-weight: 800;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.whatsapp-widget svg { width: 22px; height: 22px; flex: none; }
+.whatsapp-widget:hover { transform: translateY(-3px); box-shadow: 0 11px 28px rgba(13, 105, 54, .4); }
+.whatsapp-widget:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
 .nav-wrap { height: 68px; border-bottom: 1px solid var(--line); background: #fff; }
 .nav { height: 100%; display: flex; align-items: center; justify-content: space-between; }
@@ -334,6 +354,8 @@ body.night-mode .menu-toggle span { background: #fff; }
 .about-copy .section-heading h2 span { color: var(--orange); }
 .about-copy > p { margin: 20px 0 0; color: #55595d; font-size: clamp(14px, 1.25vw, 16px); line-height: 1.8; }
 .about-copy .button { height: 48px; margin-top: 28px; padding: 0 28px; border-radius: 24px; font-size: 13px; }
+.about-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.about-actions .button { margin-top: 0; }
 .services {
   background: transparent;
   padding: 58px 0 64px;
@@ -948,6 +970,8 @@ footer::after {
   .section-heading h2 { font-size: 42px; letter-spacing: -3px; }
   .about-art { width: min(100%, 320px); }
   .about-copy .section-heading h2 { font-size: 38px; letter-spacing: -2px; }
+  .about-actions { flex-direction: column; }
+  .whatsapp-widget { right: 16px; bottom: 16px; padding: 12px 15px; font-size: 13px; }
   .services { padding: 42px 0 48px; }
   .services-heading h2 { font-size: clamp(32px, 9vw, 40px); letter-spacing: -2px; }
   .services-grid { grid-template-columns: 1fr; gap: 12px; }
@@ -1018,8 +1042,8 @@ footer::after {
   .service-card, .service-icon { transition: none; }
   .service-icon svg { transition: none; }
   .service-card:hover, .service-card.reveal.visible:hover, .service-card:hover .service-icon, .service-card:hover .service-icon svg { transform: none; }
-  .project-card, .project-preview img, .project-review, .project-filter { transition: none; }
+  .project-card, .project-preview img, .project-review, .project-filter, .whatsapp-widget { transition: none; }
   .project-card:hover, .project-card.reveal.visible:hover, .project-card.reveal.visible:focus-within,
-  .project-review:hover, .project-filter:hover { transform: none; }
+  .project-review:hover, .project-filter:hover, .whatsapp-widget:hover { transform: none; }
   .project-card:hover .project-preview img, .project-card:focus-within .project-preview img { transform: none; }
 }
